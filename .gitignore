@@ -67,6 +67,7 @@ ops/results/
 /ops/experiments/ap-cmp-compose.yml
 
 # Local ICCIT drafts, previews, and submission-side files
+/docs/Submission/
 /ieee paper/
 /tmp/pdfs/
 /tmp/drawio-render-test/
@@ -74,6 +75,14 @@ ops/results/
 /output/pdf/2056-response*.pdf
 /output/pdf/2056-review*.pdf
 /output/pdf/iccit2026-paper.pdf
+
+# Local presentation working copies and Office lock files
+/paper/ICCIT-2026-2056.pptx
+/paper/ICCIT-2026-2056-speaker-script.docx
+/paper/ICCIT-2026-2056-final.pptx
+/paper/ICCIT-2026-2056-final-speaker-script.docx
+~$*.pptx
+~$*.docx
 
 # Local simplified paper rewrite
 /simplified-introduction-background-research-gap.txt
