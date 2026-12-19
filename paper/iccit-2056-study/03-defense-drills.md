@@ -156,6 +156,10 @@ Try W1 and W2 back to back. The first is about **which path exists**. The second
 | What crossed before a post or how its timing was measured | **15 · What crossed the bridge?** | “Each run included fresh author certificates, communities, and posts, and we report both per-object propagation and the certificate-to-post chain span.” |
 | Whether an operator can deny a write or conceal content | **16 · What the receipt proves** | “A receipt is evidence that this node accepted the identified content. A rejection before acceptance leaves no receipt.” |
 | Whether the paper measured Mastodon speed or showed smaller network traffic | **17 · What the ActivityPub tests measure** | “The local Mastodon sample measures serialized sizes. The shaped WAN comparison uses a minimal inbox and measures sender-interface traffic.” |
+| How the bridge behaved with delay, loss, or bandwidth limits | **18 · How the bridge behaved under network impairments** | “All ten posts arrived under each tested condition, and intermittent full loss increased the median to 18.595 seconds.” |
+| How drain intervals and hop count affect latency | **19 · Longer outbox drain intervals increased delay** | “The four-node sweep changes the drain interval. The separate eight-node chain measures delivery across seven hops.” |
+| Admission throughput, retries, and decoder parity | **20 · What admission load and decoder tests covered** | “The rejection batches and valid-write tests exercise different paths, and decoder agreement covers the wire format.” |
+| Which admission checks run where or how catch-up is configured | **21 · Admission stages and federation settings** | “Shared checks cover local and federated records, while stage 13 applies the originating node’s anti-abuse policy.” |
 
 Practice a round in which the examiner asks you to show the supporting slide. Give your first sentence while switching, point to the relevant value or arrow, and return to the question. Save the full table for follow-ups. Close each answer by naming the applicable operating condition or limit.
 

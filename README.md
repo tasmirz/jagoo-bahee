@@ -33,7 +33,7 @@ The manuscript uses the included vector figures. The
 
 - [Oral presentation deck](output/presentation/ICCIT2026-2056-Islands-of-Reach-oral-rehearsal.pptx)
   ([PDF](output/presentation/ICCIT2026-2056-Islands-of-Reach-oral-rehearsal.pdf)) — 14 live slides
-  with three Q&A backup slides.
+  with seven Q&A backup slides.
 - [Speaker script](output/presentation/ICCIT2026-2056-Islands-of-Reach-oral-speaker-script.docx) —
   synchronized notes with a 7:47 rehearsal target.
 - [Study guides and defense practice](paper/iccit-2056-study/00-project-setup-and-rehearsal.md)

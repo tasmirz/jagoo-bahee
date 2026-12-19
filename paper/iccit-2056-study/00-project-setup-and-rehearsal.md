@@ -19,7 +19,7 @@ Use the submitted manuscript for scientific claims, the current deck and script 
 | Motivation, novelty, and all 16 research references | `01-networking-and-system.md`, source-by-source reading map. Paper §§I–II and References. | Explain what each research family contributes and name the comparison the paper actually measures. |
 | Reachability, federation, admission, bridge policy, and audit | `01-networking-and-system.md`, network drawings and source traces. Paper §III, Figs. 1–3, and Table I. | Redraw the topology, trace one signed record, then change the failure condition. |
 | Test design, results, uncertainties, and limits | `02-experiments-and-evidence.md`, evidence index and measurements. Paper §§IV–VII, Figs. 3–5, and Tables II–III. | State each result with its setup, metric, denominator, and boundary. |
-| Final delivery and live defense | Slide map below and `03-defense-drills.md`. | Deliver the 14 live slides in time and use slides 15–17 on relevant questions. |
+| Final delivery and live defense | Slide map below and `03-defense-drills.md`. | Deliver the 14 live slides in time and use slides 15–21 on relevant questions. |
 
 The earlier NSysS slides, figure workbench, and artifact notes are useful for learning the design and development history. Use the submitted ICCIT paper to settle a claim or number. The networking and evidence guides explain how the earlier sources informed the final figures and where the reported measurements changed.
 
@@ -34,7 +34,7 @@ In quiz, whiteboard, and mock-defense modes, ask one question at a time and wait
 
 Watch for confusion about connection versus data direction, automated route validation versus timed route withdrawal, timed route withdrawal versus blocked inbound, sender-interface traffic versus serialized object size, and evidence of acceptance versus availability. Keep the single-host scope and the minimal baseline explicit. Treat citations as foundations for the concepts or design choices they support. A cited work's benchmark and an earlier draft's result are separate from the submitted ICCIT measurements. Record missed items in a compact table I can paste into the next chat.
 
-Use the question IDs and grading scale from 03-defense-drills.md. The final deck has 14 timed slides and three hidden backup slides. Ask me to distinguish each contribution from its implementation and supporting evidence. During Q&A, help me pick slide 15 for dependency latency, 16 for receipts and audit, or 17 for the ActivityPub comparison. At the end, give me the next three items to revisit. Ask for a real stopwatch time or my recorded timestamps when we check talk duration. Use the filenames and sections to point me back to material instead of inventing a detail.
+Use the question IDs and grading scale from 03-defense-drills.md. The final deck has 14 timed slides and seven hidden backup slides. Ask me to distinguish each contribution from its implementation and supporting evidence. During Q&A, help me pick slides 15–21 using the backup slide map below. At the end, give me the next three items to revisit. Ask for a real stopwatch time or my recorded timestamps when we check talk duration. Use the filenames and sections to point me back to material instead of inventing a detail.
 ```
 
 ## Practice chats
@@ -67,15 +67,15 @@ Times are elapsed rehearsal targets from the current speaker script.
 | --- | --- | --- |
 | 0:00 | 1 · Title | Name the team and state the partial-shutdown research question. |
 | 0:20 | 2 · Outline | Move through problem, contributions, and experiments in one sentence. |
-| 0:31 | 3 · Introduction | Trace restricted international transit and the surviving domestic path. |
-| 0:56 | 4 · Problem | Describe two ISP communities that can still post locally while the direct route is down. |
+| 0:31 | 3 · Introduction | Trace restricted international transit and the surviving domestic path using the campus-library question. |
+| 0:56 | 4 · Problem | Explain the research question, the three evaluated reachability states, and the completely isolated case. |
 | 1:28 | 5 · Literature | Use the table to explain the gap between prior approaches and the joint problem studied here. |
 | 1:55 | 6 · Main research contributions | Name byte-preserving admission, caller-initiated synchronization, the quota-controlled relay, and controlled evaluation. |
 | 2:26 | 7 · Architecture | Trace HTTP to the island node, gRPC through the validating relay, and the separate audit flow. Each receipt speaks for its issuer. |
 | 3:13 | 8 · Admission and recovery | Explain why accepted bytes stay exact and why stage 13 is origin-only. Then trace the outbound request and returning records. |
 | 4:11 | 9 · Route-cut testbed | Trace A1 to B1 through IX, then the bridge. A2 stays local. Show the certificate, community record, and forum post. |
 | 4:51 | 10 · Route-cut delivery | Connect 20/20 after the cut to the relay claim. Give both post medians and explain the direct-first run order. |
-| 5:34 | 11 · ActivityPub | Name the minimal push-only baseline. Compare the shaped and blocked-inbound trials separately and identify the timing endpoints. |
+| 5:34 | 11 · ActivityPub | Name the minimal push-only baseline. Trace outbound recovery under blocked inbound, then compare the separate shaped-link results and timing endpoints. |
 | 6:28 | 12 · Supplementary system validation | Group the extra tests by delivery, hop scaling, local write capacity, and wire-format agreement. |
 | 7:07 | 13 · Conclusion | Summarize the three mechanisms, the two connectivity findings, and the surviving-path and single-host limits. |
 | 7:40 | 14 · References | Thank the audience and leave the slide visible for Q&A. Target finish 7:47. |
@@ -85,8 +85,12 @@ Times are elapsed rehearsal targets from the current speaker script.
 | After slide 14 | 15 · What crossed the bridge? | How certificates, community records, and posts propagate, and how post propagation differs from chain duration. |
 | After slide 14 | 16 · What the receipt proves | What the client and audit service can demonstrate, and what stronger log properties remain open. |
 | After slide 14 | 17 · What the ActivityPub tests measure | Why shaped-link delivery, blocked inbound, and object representation answer three different questions. |
+| After slide 14 | 18 · How the bridge behaved under network impairments | Delivery and latency for each of the six fixed link conditions. |
+| After slide 14 | 19 · Longer outbox drain intervals increased delay | How the drain-interval sweep and eight-node chain measure application delivery. |
+| After slide 14 | 20 · What admission load and decoder tests covered | Local valid-write throughput, early rejection, idempotent retries, and wire-format agreement. |
+| After slide 14 | 21 · Admission stages and federation settings | Exact stage groups, deadlines, polling, and timestamp limits. |
 
-The final PowerPoint marks these three slides as hidden. Practice jumping to them in Slide Show, then return to the references or conclusion after the answer. All backup material belongs outside the timed run.
+The final PowerPoint marks these seven slides as hidden. Practice jumping to them in Slide Show, then return to the references or conclusion after the answer. All backup material belongs outside the timed run.
 
 If time runs short, shorten the outline and the spoken list of related work, then give only the main scaling result on slide 12. Keep the operating conditions on slides 10–11 and the limitations on slide 13.
 

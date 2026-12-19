@@ -16,13 +16,13 @@ For every result recall the **condition**, **denominator**, **timing endpoints**
 | Submitted paper | What to learn from it | Where it appears in the final deck |
 | --- | --- | --- |
 | Fig. 1 · Architecture and reachability | The L0–L4 regimes, HTTP and gRPC paths, both bridge uplinks, and the separate audit flow. | Slides 4 and 7. |
-| Fig. 2 · Admission | Which checks precede commit, stage 13 at the origin, and what gets stored, signed, or queued. | Slide 8. |
+| Fig. 2 · Admission | Which checks precede commit, stage 13 at the origin, and what gets stored, signed, or queued. | Slide 8 and backup slide 21. |
 | Fig. 3 · Route-cut topology | Three internal networks and four application nodes. Understand the route before and after withdrawing the shared exchange. | Slide 9. |
-| Fig. 4 · Scaling | The eight-node hop series and the four-node drain-interval sweep are separate runs. Each measures application delivery. | Slide 12. |
+| Fig. 4 · Scaling | The eight-node hop series and the four-node drain-interval sweep are separate runs. Each measures application delivery. | Slide 12 and backup slide 19. |
 | Fig. 5a · Route regimes | Separate timings for certificate, community, and post propagation plus end-to-end chain span. | Slide 10 and backup slide 15. |
-| Fig. 5b · Network emulation | The same 10/10 count across all six settings coexists with much slower recovery under intermittent loss. | Slide 12 and §2 below. |
+| Fig. 5b · Network emulation | The same 10/10 count across all six settings coexists with much slower recovery under intermittent loss. | Slide 12, backup slide 18, and §2 below. |
 | Table I · Audit | Admission evidence, log growth, conflicting heads, and refusal are different assurance questions. | Slides 7–8 and backup slide 16. |
-| Table II · Admission under load | Rejected or idempotent inputs and valid writes exercise different paths. Throughput and tail latency change with concurrency. | Slide 12 and §5 below. |
+| Table II · Admission under load | Rejected or idempotent inputs and valid writes exercise different paths. Throughput and tail latency change with concurrency. | Slide 12, backup slide 20, and §5 below. |
 | Table IIIa · Object size | The Mastodon sample measures serialized representations, including gzip and raw non-text bytes. | Backup slide 17. |
 | Table IIIb · Asymmetric reachability | Periodic pull with blocked inbound and the separate listener-disabled run have different timing anchors. | Slide 11 and backup slide 17. |
 | Table IIIc · Shaped comparison | Both delivered 20/20. Compare interface traffic, and explain the different latency endpoints. | Slide 11 and backup slide 17. |

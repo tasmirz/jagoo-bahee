@@ -17,7 +17,7 @@ lists the paper in **Online 2, TS-107 WCN-7, Wireless & Networking**, on **Satur
 | Check-in | Join Online Room 2 by 4:15 PM. Use the paper ID, surname, and institution as the display name. Provide the paper ID, name, affiliation, and email to session moderators in chat. |
 | Delivery | A registered author or coauthor must present live through screen sharing and participate in Q&A. Prepare the slides and test the equipment in advance. A backup slide copy may be sent to the moderators. |
 | Attendance | Remain through the full technical session, mute when another speaker has the floor, monitor chat, and follow the chairs. |
-| Slide design | The online instructions leave the layout to presenters. The deck is landscape with a conventional academic research structure and three hidden backup slides. |
+| Slide design | The online instructions leave the layout to presenters. The landscape deck uses the conference branding from the earlier slides, a clear academic research structure, and seven hidden backup slides. |
 
 [Online oral guidelines](https://iccit.org.bd/2026/online-virtual-oral-presentation-guidelines/) ·
 [Official online room links](https://docs.google.com/document/d/12tHVcSpzx9acsnm_HsFBYnzxLQj6FoAKJm25iAuSR70/edit)
@@ -37,7 +37,9 @@ The conference lists `contact@iccit.org.bd` for general queries. [ICCIT Contact]
   informed the reachability, admission, and relay diagrams. The camera-ready manuscript governs
   the final presentation's reported measurements.
 - The [oral rehearsal deck](../output/presentation/ICCIT2026-2056-Islands-of-Reach-oral-rehearsal.pptx)
-  has 14 live slides and three hidden Q&A slides. The [speaker script](../output/presentation/ICCIT2026-2056-Islands-of-Reach-oral-speaker-script.docx)
+  combines the conference-branded formatting of the [original deck](../output/presentation/ICCIT2026-2056-Islands-of-Reach.pptx)
+  with additional experimental detail from the [polished deck](../output/presentation/ICCIT2026-2056-Islands-of-Reach-polished.pptx).
+  It has 14 live slides and seven hidden Q&A slides. The [speaker script](../output/presentation/ICCIT2026-2056-Islands-of-Reach-oral-speaker-script.docx)
   and [study guides](../paper/iccit-2056-study/00-project-setup-and-rehearsal.md) follow the same
   slide numbering and timing.
 
