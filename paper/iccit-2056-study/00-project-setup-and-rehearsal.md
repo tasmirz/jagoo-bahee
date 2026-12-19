@@ -19,7 +19,7 @@ Use the submitted manuscript for scientific claims, the current deck and script 
 | Motivation, novelty, and all 16 research references | `01-networking-and-system.md`, source-by-source reading map. Paper §§I–II and References. | Explain what each research family contributes and name the comparison the paper actually measures. |
 | Reachability, federation, admission, bridge policy, and audit | `01-networking-and-system.md`, network drawings and source traces. Paper §III, Figs. 1–3, and Table I. | Redraw the topology, trace one signed record, then change the failure condition. |
 | Test design, results, uncertainties, and limits | `02-experiments-and-evidence.md`, evidence index and measurements. Paper §§IV–VII, Figs. 3–5, and Tables II–III. | State each result with its setup, metric, denominator, and boundary. |
-| Final delivery and live defense | Slide map below and `03-defense-drills.md`. | Deliver the 14 live slides in time and use slides 15–21 on relevant questions. |
+| Final delivery and live defense | Slide map below and `03-defense-drills.md`. | Deliver the 15 live slides in time and use slides 16–22 on relevant questions. |
 
 The earlier NSysS slides, figure workbench, and artifact notes are useful for learning the design and development history. Use the submitted ICCIT paper to settle a claim or number. The networking and evidence guides explain how the earlier sources informed the final figures and where the reported measurements changed.
 
@@ -34,7 +34,7 @@ In quiz, whiteboard, and mock-defense modes, ask one question at a time and wait
 
 Watch for confusion about connection versus data direction, automated route validation versus timed route withdrawal, timed route withdrawal versus blocked inbound, sender-interface traffic versus serialized object size, and evidence of acceptance versus availability. Keep the single-host scope and the minimal baseline explicit. Treat citations as foundations for the concepts or design choices they support. A cited work's benchmark and an earlier draft's result are separate from the submitted ICCIT measurements. Record missed items in a compact table I can paste into the next chat.
 
-Use the question IDs and grading scale from 03-defense-drills.md. The final deck has 14 timed slides and seven hidden backup slides. Ask me to distinguish each contribution from its implementation and supporting evidence. During Q&A, help me pick slides 15–21 using the backup slide map below. At the end, give me the next three items to revisit. Ask for a real stopwatch time or my recorded timestamps when we check talk duration. Use the filenames and sections to point me back to material instead of inventing a detail.
+Use the question IDs and grading scale from 03-defense-drills.md. The final deck has 15 timed slides and seven hidden backup slides. Ask me to distinguish each contribution from its implementation and supporting evidence. During Q&A, help me pick slides 16–22 using the backup slide map below. At the end, give me the next three items to revisit. Ask for a real stopwatch time or my recorded timestamps when we check talk duration. Use the filenames and sections to point me back to material instead of inventing a detail.
 ```
 
 ## Practice chats
@@ -78,17 +78,18 @@ Times are elapsed rehearsal targets from the current speaker script.
 | 5:34 | 11 · ActivityPub | Name the minimal push-only baseline. Trace outbound recovery under blocked inbound, then compare the separate shaped-link results and timing endpoints. |
 | 6:28 | 12 · Supplementary system validation | Group the extra tests by delivery, hop scaling, local write capacity, and wire-format agreement. |
 | 7:07 | 13 · Conclusion | Summarize the three mechanisms, the two connectivity findings, and the surviving-path and single-host limits. |
-| 7:40 | 14 · References | Thank the audience and leave the slide visible for Q&A. Target finish 7:47. |
+| 7:40 | 14 · References (1 of 2) | Briefly introduce the IEEE-formatted reference list. |
+| 7:43 | 15 · References (2 of 2) | Thank the audience and leave the slide visible for Q&A. Target finish 7:47. |
 
 | Q&A only | Backup slide | Use it when asked |
 | --- | --- | --- |
-| After slide 14 | 15 · What crossed the bridge? | How certificates, community records, and posts propagate, and how post propagation differs from chain duration. |
-| After slide 14 | 16 · What the receipt proves | What the client and audit service can demonstrate, and what stronger log properties remain open. |
-| After slide 14 | 17 · What the ActivityPub tests measure | Why shaped-link delivery, blocked inbound, and object representation answer three different questions. |
-| After slide 14 | 18 · How the bridge behaved under network impairments | Delivery and latency for each of the six fixed link conditions. |
-| After slide 14 | 19 · Longer outbox drain intervals increased delay | How the drain-interval sweep and eight-node chain measure application delivery. |
-| After slide 14 | 20 · What admission load and decoder tests covered | Local valid-write throughput, early rejection, idempotent retries, and wire-format agreement. |
-| After slide 14 | 21 · Admission stages and federation settings | Exact stage groups, deadlines, polling, and timestamp limits. |
+| After slide 15 | 16 · What crossed the bridge? | How certificates, community records, and posts propagate, and how post propagation differs from chain duration. |
+| After slide 15 | 17 · What the receipt proves | What the client and audit service can demonstrate, and what stronger log properties remain open. |
+| After slide 15 | 18 · What the ActivityPub tests measure | Why shaped-link delivery, blocked inbound, and object representation answer three different questions. |
+| After slide 15 | 19 · How the bridge behaved under network impairments | Delivery and latency for each of the six fixed link conditions. |
+| After slide 15 | 20 · Longer outbox drain intervals increased delay | How the drain-interval sweep and eight-node chain measure application delivery. |
+| After slide 15 | 21 · What admission load and decoder tests covered | Local valid-write throughput, early rejection, idempotent retries, and wire-format agreement. |
+| After slide 15 | 22 · Admission stages and federation settings | Exact stage groups, deadlines, polling, and timestamp limits. |
 
 The final PowerPoint marks these seven slides as hidden. Practice jumping to them in Slide Show, then return to the references or conclusion after the answer. All backup material belongs outside the timed run.
 

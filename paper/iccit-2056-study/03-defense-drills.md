@@ -137,11 +137,11 @@ Try W1 and W2 back to back. The first is about **which path exists**. The second
 
 **Q28 · Resources.** The reported memory figures are container snapshots taken in specific experimental conditions. Valid-write application memory ranged from 108 to 181 MiB across the batches, and the eight-node chain reported 77–111 MiB per node. Peak memory, disk growth, and hardware-specific capacity would need more measurement. **Source:** §§V-B and VI, Table II.
 
-**Q29 · Peer observations.** Peers compare current heads for a matching server key and can flag same-size conflicting roots or a smaller tree in a newer head. Nodes serve locally generated consistency proofs. Automated peer verification of log growth, verification of peer-head signatures, and full cross-observer split-view detection remain open. **Source:** §III-D, Table I, backup slide 16.
+**Q29 · Peer observations.** Peers compare current heads for a matching server key and can flag same-size conflicting roots or a smaller tree in a newer head. Nodes serve locally generated consistency proofs. Automated peer verification of log growth, verification of peer-head signatures, and full cross-observer split-view detection remain open. **Source:** §III-D, Table I, backup slide 17.
 
 **Q30 · Signed replication precedents.** AT Protocol uses signed repository commits. Nostr exchanges signed events with relays. We cite them as examples of verifiable replication designs. Our own measurements involve exact-byte admission and recovery between forum servers, with a minimal ActivityPub inbox as the delivery baseline. **Source:** §II, §§IV and V-C, references [8]–[10].
 
-**Q31 · Research history.** The earlier deck and figure workbench informed the reachability ladder, admission stages, bridge paths, dependency order, and audit workflow. The submitted ICCIT paper governs reported numbers. Its route-cut comparison uses 20 fresh chains per regime, and its separate Mastodon sample contains 40 local synthetic posts. **Source:** slides 4, 7–9, and 15–17, manuscript §§IV–V.
+**Q31 · Research history.** The earlier deck and figure workbench informed the reachability ladder, admission stages, bridge paths, dependency order, and audit workflow. The submitted ICCIT paper governs reported numbers. Its route-cut comparison uses 20 fresh chains per regime, and its separate Mastodon sample contains 40 local synthetic posts. **Source:** slides 4, 7–9, and 16–18, manuscript §§IV–V.
 
 **Q32 · Source trace.** The ingress pipeline shows where common byte, signature, and acceptance checks run. Federation sync implements backfill and periodic pull. The baseline and comparison harness show the configured delivery path and timing boundaries. These files explain mechanisms and procedure. The submitted Results section supplies the reported measurements. **Source:** implementation maps in documents 01–02, paper §§III–V.
 
@@ -153,13 +153,13 @@ Try W1 and W2 back to back. The first is about **which path exists**. The second
 
 | If asked about | Use | First sentence to practice |
 | --- | --- | --- |
-| What crossed before a post or how its timing was measured | **15 · What crossed the bridge?** | “Each run included fresh author certificates, communities, and posts, and we report both per-object propagation and the certificate-to-post chain span.” |
-| Whether an operator can deny a write or conceal content | **16 · What the receipt proves** | “A receipt is evidence that this node accepted the identified content. A rejection before acceptance leaves no receipt.” |
-| Whether the paper measured Mastodon speed or showed smaller network traffic | **17 · What the ActivityPub tests measure** | “The local Mastodon sample measures serialized sizes. The shaped WAN comparison uses a minimal inbox and measures sender-interface traffic.” |
-| How the bridge behaved with delay, loss, or bandwidth limits | **18 · How the bridge behaved under network impairments** | “All ten posts arrived under each tested condition, and intermittent full loss increased the median to 18.595 seconds.” |
-| How drain intervals and hop count affect latency | **19 · Longer outbox drain intervals increased delay** | “The four-node sweep changes the drain interval. The separate eight-node chain measures delivery across seven hops.” |
-| Admission throughput, retries, and decoder parity | **20 · What admission load and decoder tests covered** | “The rejection batches and valid-write tests exercise different paths, and decoder agreement covers the wire format.” |
-| Which admission checks run where or how catch-up is configured | **21 · Admission stages and federation settings** | “Shared checks cover local and federated records, while stage 13 applies the originating node’s anti-abuse policy.” |
+| What crossed before a post or how its timing was measured | **16 · What crossed the bridge?** | “Each run included fresh author certificates, communities, and posts, and we report both per-object propagation and the certificate-to-post chain span.” |
+| Whether an operator can deny a write or conceal content | **17 · What the receipt proves** | “A receipt is evidence that this node accepted the identified content. A rejection before acceptance leaves no receipt.” |
+| Whether the paper measured Mastodon speed or showed smaller network traffic | **18 · What the ActivityPub tests measure** | “The local Mastodon sample measures serialized sizes. The shaped WAN comparison uses a minimal inbox and measures sender-interface traffic.” |
+| How the bridge behaved with delay, loss, or bandwidth limits | **19 · How the bridge behaved under network impairments** | “All ten posts arrived under each tested condition, and intermittent full loss increased the median to 18.595 seconds.” |
+| How drain intervals and hop count affect latency | **20 · Longer outbox drain intervals increased delay** | “The four-node sweep changes the drain interval. The separate eight-node chain measures delivery across seven hops.” |
+| Admission throughput, retries, and decoder parity | **21 · What admission load and decoder tests covered** | “The rejection batches and valid-write tests exercise different paths, and decoder agreement covers the wire format.” |
+| Which admission checks run where or how catch-up is configured | **22 · Admission stages and federation settings** | “Shared checks cover local and federated records, while stage 13 applies the originating node’s anti-abuse policy.” |
 
 Practice a round in which the examiner asks you to show the supporting slide. Give your first sentence while switching, point to the relevant value or arrow, and return to the question. Save the full table for follow-ups. Close each answer by naming the applicable operating condition or limit.
 

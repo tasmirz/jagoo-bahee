@@ -99,7 +99,7 @@ Q&A detail from §III-C. The paper gives RPC deadlines of 5 seconds for control,
 | Merkle inclusion proof | Does this content ID appear under that particular signed root? |
 | Consistency proof | Does a newer tree extend an earlier tree by appending entries? The paper distinguishes locally served proofs from automated peer verification. |
 
-For backup slide 16, trace origin node → client → independent audit service. The first arrow is acceptance evidence returned to the client. The second is the client sending an audit certificate for verification after the write. One verified receipt can support a claim about one signer and one log state. Future retrieval and cross-observer consistency require separate evidence.
+For backup slide 17, trace origin node → client → independent audit service. The first arrow is acceptance evidence returned to the client. The second is the client sending an audit certificate for verification after the write. One verified receipt can support a claim about one signer and one log state. Future retrieval and cross-observer consistency require separate evidence.
 
 ## What each of the 16 references contributes
 
