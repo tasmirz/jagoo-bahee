@@ -103,9 +103,11 @@ The current path selector filters peer endpoints by measured live scopes and end
 | Merkle inclusion proof | Does this content ID appear under that particular signed root? |
 | Consistency proof | Does a newer tree extend an earlier tree by appending entries? The paper distinguishes locally served proofs from automated peer verification. |
 
-For backup slide 17, trace origin node → client → independent audit service. The first arrow is acceptance evidence returned to the client. The second is the client sending an audit certificate for verification after the write. One verified receipt can support a claim about one signer and one log state. Future retrieval and cross-observer consistency require separate evidence.
+For backup slide 16, trace origin node → client → independent audit service. The first arrow is acceptance evidence returned to the client. The second is the client sending an audit certificate for verification after the write. One verified receipt can support a claim about one signer and one log state. Future retrieval and cross-observer consistency require separate evidence.
 
 ## What each of the 16 references contributes
+
+The following map uses the submitted paper's reference numbering. The presentation selects nine essential works. Its reference numbers [1]–[9] correspond to manuscript references [1], [3], [4], [5], [8], [9], [11], [15], and [16], respectively. Use the manuscript's complete list for deeper study and follow-up defense questions.
 
 Use the numbers as printed in `2056.pdf`. Slides 5 and 14 select references for the live talk. The remaining references support definitions and implementation decisions in the manuscript. The table describes how this paper uses the work. Only the minimal ActivityPub inbox is a measured external delivery baseline in the paper.
 

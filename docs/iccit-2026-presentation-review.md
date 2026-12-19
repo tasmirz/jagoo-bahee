@@ -39,12 +39,13 @@ The conference lists `contact@iccit.org.bd` for general queries. [ICCIT Contact]
 - The [oral rehearsal deck](../output/presentation/ICCIT2026-2056-Islands-of-Reach-oral-rehearsal.pptx)
   combines the conference-branded formatting of the [original deck](../output/presentation/ICCIT2026-2056-Islands-of-Reach.pptx)
   with additional experimental detail from the [polished deck](../output/presentation/ICCIT2026-2056-Islands-of-Reach-polished.pptx).
-  It has 15 live slides, including two IEEE-style reference pages, and seven hidden Q&A slides.
-  The inline citations retain the manuscript's reference numbering and follow IEEE style.
+  It has 14 live slides, including one IEEE-style reference page with nine directly cited sources,
+  and seven hidden Q&A slides. The presentation citations are numbered sequentially in slide order.
+  The complete manuscript contains all sixteen references.
   [IEEE Reference Guide](https://journals.ieeeauthorcenter.ieee.org/wp-content/uploads/sites/7/IEEE_Reference_Guide.pdf).
   The [speaker script](../output/presentation/ICCIT2026-2056-Islands-of-Reach-oral-speaker-script.docx)
   and [study guides](../paper/iccit-2056-study/00-project-setup-and-rehearsal.md) follow the same
-  slide numbering and timing. The script includes spoken explanations for slides 16–22 and 36
+  slide numbering and timing. The script includes spoken explanations for slides 15–21 and 36
   defense questions tailored to the Wireless & Networking session. The backup explanations also
   appear in the PowerPoint speaker notes.
 
