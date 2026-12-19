@@ -93,6 +93,8 @@ Times are elapsed rehearsal targets from the current speaker script.
 
 The final PowerPoint marks these seven slides as hidden. Practice jumping to them in Slide Show, then return to the references or conclusion after the answer. All backup material belongs outside the timed run.
 
+For the Wireless & Networking panel, use the [speaker script](../../output/presentation/ICCIT2026-2056-Islands-of-Reach-oral-speaker-script.docx) after the timed talk. Start with its ten priority questions (P1–P10). Rehearse the short explanations for slides 16–22, then use the networking follow-ups (N1–N14) and security follow-ups (S1–S12). Focus on the difference between an application relay and IP routing, outbound-only recovery, the limitations of network emulation, specific measurement conditions, signed-record admission, and the scope of the audit evidence. The script includes repository-backed answers on path selection and transport encryption.
+
 If time runs short, shorten the outline and the spoken list of related work, then give only the main scaling result on slide 12. Keep the operating conditions on slides 10–11 and the limitations on slide 13.
 
 ## Readiness check

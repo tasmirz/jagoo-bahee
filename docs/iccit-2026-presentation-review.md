@@ -44,7 +44,9 @@ The conference lists `contact@iccit.org.bd` for general queries. [ICCIT Contact]
   [IEEE Reference Guide](https://journals.ieeeauthorcenter.ieee.org/wp-content/uploads/sites/7/IEEE_Reference_Guide.pdf).
   The [speaker script](../output/presentation/ICCIT2026-2056-Islands-of-Reach-oral-speaker-script.docx)
   and [study guides](../paper/iccit-2056-study/00-project-setup-and-rehearsal.md) follow the same
-  slide numbering and timing.
+  slide numbering and timing. The script includes spoken explanations for slides 16–22 and 36
+  defense questions tailored to the Wireless & Networking session. The backup explanations also
+  appear in the PowerPoint speaker notes.
 
 ## What the paper supports
 

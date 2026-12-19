@@ -67,6 +67,13 @@ Try W1 and W2 back to back. The first is about **which path exists**. The second
 | Q30 | How do AT Protocol and Nostr relate to the signing approach? What can we say from citing them? |
 | Q31 | What did the older NSysS deck contribute to the final talk? How would you resolve a numeric discrepancy? |
 | Q32 | Point to one source artifact for admission, recovery, and the baseline. What evidence does each provide? |
+| Q33 | Why is this relevant to a Wireless & Networking panel, and which wireless properties remain unmeasured? |
+| Q34 | How does the implementation choose a reachable peer endpoint and uplink? |
+| Q35 | How do TCP reliability, gRPC RPCs, and durable application retries relate? |
+| Q36 | Do the signed envelopes provide encryption? What transport credential settings does the repository use? |
+| Q37 | What changes if an author key is compromised or a revocation has not arrived during a partition? |
+| Q38 | How do a Merkle inclusion proof and consistency proof differ? |
+| Q39 | How does the design relate to delay-tolerant networking and device meshes? |
 
 ### Follow-ups for a second round
 
@@ -145,6 +152,20 @@ Try W1 and W2 back to back. The first is about **which path exists**. The second
 
 **Q32 · Source trace.** The ingress pipeline shows where common byte, signature, and acceptance checks run. Federation sync implements backfill and periodic pull. The baseline and comparison harness show the configured delivery path and timing boundaries. These files explain mechanisms and procedure. The submitted Results section supplies the reported measurements. **Source:** implementation maps in documents 01–02, paper §§III–V.
 
+**Q33 · Wireless relevance.** The application communicates over available IP paths. The testbed emulates network-level delay, loss, bandwidth constraints, and intermittent loss. RF propagation, wireless MAC contention, mobility, handovers, and real access-network performance remain unmeasured. **Source:** §§IV, V-A, VI, backup slide 19.
+
+**Q34 · Uplink selection.** The implemented path selector filters endpoints by usable measured scopes and endpoint backoff. It prefers narrower reachable scopes, with same-ASN affinity within a scope, and selects an appropriate uplink. The gRPC dial binds the chosen source IP. This operates over existing IP routing. **Source:** [path-selection.ts](../../backend/src/core/domain/transport/path-selection.ts), [federation-client.ts](../../backend/src/adapters/outbound/grpc/federation-client.ts), §VI.
+
+**Q35 · Reliability layers.** gRPC uses HTTP/2 over TCP for caller-initiated RPCs. TCP provides reliable ordered transfer while the connection survives. A durably queued object can be retried after RPC failure. The receiving node deduplicates accepted content and checks replay. **Source:** §§III-B–C, V-B, backup slides 21–22.
+
+**Q36 · Transport security.** Ed25519 signatures authenticate the signing key and protect signed-object integrity. The current composed gRPC client and server default to insecure transport credentials. Authenticated TLS is a deployment improvement. Endpoint and timing visibility and anonymity remain limitations. **Source:** [federation.server.ts](../../backend/src/adapters/inbound/grpc/federation.server.ts), [federation-client.ts](../../backend/src/adapters/outbound/grpc/federation-client.ts), [app.module.ts](../../backend/src/composition/app.module.ts), §VI.
+
+**Q37 · Key compromise and revocation.** A stolen signing key can produce valid signatures under that key. The implementation checks certificate validity at creation time and rejects envelopes at or after a known revocation's effective time. A partition can delay revocation information. The paper leaves compromise recovery and revocation propagation unmeasured. **Source:** [signature.ts](../../backend/src/core/domain/pipeline/signature.ts), §III-B.
+
+**Q38 · Merkle proofs.** Inclusion reconstructs the root of a signed tree head from the content-ID leaf and sibling hashes. Consistency establishes append-only growth between two tree states. The ALS verifies inclusion, and automatic peer consistency verification remains open. **Source:** §III-D, Table I, backup slide 17.
+
+**Q39 · Store-and-forward and meshes.** The design stores signed records while waiting for reachable peer RPCs, conceptually sharing a store-and-forward model. The evaluated prototype uses known IP peers; the cited device meshes cover a different connectivity regime. The paper does not benchmark delay-tolerant routing or device-to-device radio protocols. **Source:** §§I–III, slide 5.
+
 **F1.** The node can initiate outbound `Deliver` to push data it already has if the peer is reachable. With pull, it initiates a request and data returns toward it. **F2.** Both nodes lack a known listening endpoint they can reach and use to begin synchronization in this design. **F3.** If the destination clock is 600 ms ahead of the source clock, the reported difference includes about +600 ms of clock offset. Synchronize and estimate inter-host error or use a measurement design that can bound it. **F4.** Match storage and verification work and time the same boundaries across implementations.
 
 **F5.** The receipt supports A1’s acceptance. B1 may be unreachable, reject the record, or be waiting for dependencies or retries. **F6.** Recovery depends on usable routes, a working peer, and admission limits. The episode measured delivery after restored connectivity. A seven-day age window can exclude old records and retries can exhaust. **F7.** Receiving peers can limit ingress and apply their own validation and authorization. A permissive origin’s decision is one input to the path. **F8.** The malformed batch exercises early rejection at HTTP concurrency 16. Valid writes at concurrency 32 require admission and storage, including projection and log work, so the metric measures a different path under a different workload.
@@ -165,7 +186,7 @@ Practice a round in which the examiner asks you to show the supporting slide. Gi
 
 ## Finish with a five-minute mock defense
 
-Use Q04, Q11, Q14, and Q09 in the first sitting, then add an unscripted follow-up. Use Q02, Q07, Q16, and Q19 in the second. For a final foundation round, use Q21, Q25, Q29, and Q30 and include one backup-slide jump. End by explaining the paper’s contribution and limits in 30 seconds. Record this small log after each sitting and paste it into the next Project chat for targeted review.
+Use Q04, Q11, Q14, and Q09 in the first sitting, then add an unscripted follow-up. Use Q02, Q07, Q16, and Q19 in the second. For the Wireless & Networking panel, use Q33, Q34, Q13, Q36, and Q38, and include one backup-slide jump. For a foundation round, use Q21, Q25, Q29, and Q30. End by explaining the paper’s contribution and limits in 30 seconds. Record this small log after each sitting and paste it into the next Project chat for targeted review.
 
 | Question ID | Score 0–3 | Exact gap | Paper location | Retry result |
 | --- | --- | --- | --- | --- |

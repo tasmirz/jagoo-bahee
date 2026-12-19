@@ -35,7 +35,8 @@ The manuscript uses the included vector figures. The
   ([PDF](output/presentation/ICCIT2026-2056-Islands-of-Reach-oral-rehearsal.pdf)) — 15 live slides
   including two IEEE-style reference slides, with seven Q&A backup slides.
 - [Speaker script](output/presentation/ICCIT2026-2056-Islands-of-Reach-oral-speaker-script.docx) —
-  synchronized notes with a 7:47 rehearsal target.
+  synchronized notes with a 7:47 rehearsal target, explanations for all seven backup slides, and
+  36 prioritized networking, measurement, and security defense questions.
 - [Study guides and defense practice](paper/iccit-2056-study/00-project-setup-and-rehearsal.md)
   — project setup, networking, experimental evidence, and mock Q&A.
 - [Presentation review](docs/iccit-2026-presentation-review.md) — submission scope, guideline
